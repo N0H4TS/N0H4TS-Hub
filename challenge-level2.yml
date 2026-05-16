@@ -1,0 +1,26 @@
+attribution: ivan
+author: ivan
+category: Web
+connection_info: http://localhost:9901
+description: |-
+  The Hub has a Shoutout Board where crew members post messages.
+
+  You can post a shoutout of your own. After submitting, you'll get a
+  confirmation — but the real action happens when someone loads the board.
+
+  Leave something behind that the page won't forget.
+extra:
+  decay: 150
+  initial: 750
+  minimum: 75
+files:
+  - dist-n0h4ts-hub.zip
+flags:
+  - "n0h4ts{st0r3d_xss_sh0ut0ut_b04rd_p3rs1st3d}"
+hints:
+  - "After posting, nothing happens immediately. Try navigating to the Board page."
+  - "If your payload fires every time the page loads — for you and anyone else — it's not reflected. It's stored."
+name: n0h4ts Hub - Level 2 (Easy)
+state: visible
+type: dynamic
+value: 750

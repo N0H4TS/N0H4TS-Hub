@@ -1,0 +1,26 @@
+attribution: ivan
+author: ivan
+category: Web
+connection_info: http://localhost:9901
+description: |-
+  Welcome to n0h4ts Hub — the official community platform for the n0h4ts crew.
+
+  The platform has a search feature to find posts and members. Something about the
+  way it handles your search term feels... off.
+
+  Can you make the page do something it wasn't supposed to?
+extra:
+  decay: 150
+  initial: 500
+  minimum: 50
+files:
+  - dist-n0h4ts-hub.zip
+flags:
+  - "n0h4ts{r3fl3ct3d_xss_s34rch_qu3ry_1nj3ct3d}"
+hints:
+  - "Try searching for something and look carefully at what appears on the page and in the URL bar."
+  - "What happens if your search term contains HTML?"
+name: n0h4ts Hub - Level 1 (Easy)
+state: visible
+type: dynamic
+value: 500

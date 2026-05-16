@@ -1,0 +1,26 @@
+attribution: ivan
+author: ivan
+category: Web
+connection_info: http://localhost:9901
+description: |-
+  The Hub lets members import their CTF write-ups by URL. Paste a link and
+  the server fetches a preview of the content for the community feed.
+
+  The server makes that request, not your browser. Where exactly does it go?
+  And what else might be reachable from inside?
+extra:
+  decay: 150
+  initial: 1000
+  minimum: 100
+files:
+  - dist-n0h4ts-hub.zip
+flags:
+  - "n0h4ts{ssrf_wr1t3up_1mp0rt_1nt3rn4l_l34k}"
+hints:
+  - "The server fetches whatever URL you provide. What happens if you point it at itself?"
+  - "Something else is running inside the container. How would you find it?"
+  - "Use Burp Intruder or ffuf to scan ports on 127.0.0.1. What does an open port look like compared to a closed one?"
+name: n0h4ts Hub - Level 4 (Hard)
+state: visible
+type: dynamic
+value: 1000

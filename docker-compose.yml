@@ -1,0 +1,18 @@
+name: n0h4ts-hub
+
+services:
+  app:
+    build: ./service
+    container_name: n0h4ts-hub-app
+    ports:
+      - "9901:3000"
+    environment:
+      - NODE_ENV=production
+      - JWT_SECRET=n0h4ts-hub-jwt-secret-2026
+      - FLAG1=n0h4ts{r3fl3ct3d_xss_s34rch_qu3ry_1nj3ct3d}
+      - FLAG2=n0h4ts{st0r3d_xss_sh0ut0ut_b04rd_p3rs1st3d}
+      - FLAG3=n0h4ts{d0m_xss_sp0tl1ght_1nn3rHTML_pwn3d}
+      - FLAG4=n0h4ts{ssrf_wr1t3up_1mp0rt_1nt3rn4l_l34k}
+    mem_limit: 256m
+    cpus: 0.5
+    restart: unless-stopped

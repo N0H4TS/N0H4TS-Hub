@@ -1,0 +1,27 @@
+attribution: ivan
+author: ivan
+category: Web
+connection_info: http://localhost:9901
+description: |-
+  The Member Spotlight page lets you highlight any crew member by name.
+  The URL hash controls what gets displayed.
+
+  Your usual tricks won't work here. The server is completely innocent —
+  no request even leaves your browser. Figure out why your payload fails,
+  then find one that doesn't.
+extra:
+  decay: 150
+  initial: 1000
+  minimum: 100
+files:
+  - dist-n0h4ts-hub.zip
+flags:
+  - "n0h4ts{d0m_xss_sp0tl1ght_1nn3rHTML_pwn3d}"
+hints:
+  - "Watch the URL bar when you interact with the Spotlight page. Does the page ever make a request to the server?"
+  - "The display is updated by JavaScript using innerHTML. Look up what innerHTML does to <script> tags."
+  - "If <script> doesn't work, what other HTML elements can execute JavaScript?"
+name: n0h4ts Hub - Level 3 (Medium)
+state: visible
+type: dynamic
+value: 1000
